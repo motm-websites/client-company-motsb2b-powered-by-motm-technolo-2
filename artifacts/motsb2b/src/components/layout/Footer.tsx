@@ -6,7 +6,12 @@ export function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
         <div className="md:col-span-2 space-y-4">
           <div className="h-10 flex items-center">
-            <span className="text-2xl font-bold font-display text-white">MOTSB2B</span>
+            <img
+              src="/logo.png"
+              alt="MOTSB2B"
+              className="h-10 w-auto object-contain"
+              style={{ maxHeight: "40px" }}
+            />
           </div>
           <p className="text-sm text-white/55 font-medium tracking-wide">POWERED BY MOTM TECHNOLOGIES</p>
           <p className="text-white/70 max-w-sm mt-4 text-balance">

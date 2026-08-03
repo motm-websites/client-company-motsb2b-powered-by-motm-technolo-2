@@ -32,8 +32,15 @@ export function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
-        <Link href="/" className="text-2xl font-bold font-display tracking-tight text-white flex items-center gap-2 z-50 hover:text-white/90 transition-colors">
-          MOTSB2B
+        <Link href="/" className="flex items-center z-50 h-10 hover:opacity-90 transition-opacity" aria-label="MOTSB2B home">
+          <div className="h-10 w-auto flex items-center">
+            <img
+              src="/logo.png"
+              alt="MOTSB2B"
+              className="h-10 w-auto object-contain"
+              style={{ maxHeight: "40px" }}
+            />
+          </div>
         </Link>
 
         {/* Desktop Nav */}
