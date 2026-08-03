@@ -1,0 +1,299 @@
+[
+  {
+    "id": "hero-poster",
+    "prompt": "Cinematic wide shot of a modern, high-tech industrial manufacturing facility with a faint glowing digital pipeline overlay communicating data flow. Dark mood, dramatic lighting, highly engineered aesthetic. Deep navy and subtle teal accents. No text, no logos.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/hero-poster.png"
+  },
+  {
+    "id": "service-market-research",
+    "prompt": "Macro shot of a glowing digital dashboard on a dark screen analyzing industrial market data. Technical, precise, no text.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-market-research.png"
+  },
+  {
+    "id": "service-abm",
+    "prompt": "Abstract representation of targeted account networks. Glowing nodes connecting specifically to high-value industrial targets. Dark background, navy and teal glowing elements.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-abm.png"
+  },
+  {
+    "id": "service-appointment-setting",
+    "prompt": "A sophisticated digital calendar interface glowing in a dark room, next to an industrial engineer's hard hat and blueprints. Conceptual, professional.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-appointment-setting.png"
+  },
+  {
+    "id": "service-lead-generation",
+    "prompt": "Abstract data funnel made of glowing fiber optic cables leading to a bright, focused point. Dark industrial theme, teal glow.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-lead-generation.png"
+  },
+  {
+    "id": "service-sales-outsourcing",
+    "prompt": "Silhouettes of a professional team in a modern boardroom looking out over an industrial manufacturing plant. Night scene, cinematic.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-sales-outsourcing.png"
+  },
+  {
+    "id": "service-sdr",
+    "prompt": "A modern headset resting on a sleek dark desk with subtle glowing data screens in the background. Professional B2B environment.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-sdr.png"
+  },
+  {
+    "id": "service-demand-gen",
+    "prompt": "Abstract visualization of market momentum. Glowing data ripples expanding outward across a dark topological map.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-demand-gen.png"
+  },
+  {
+    "id": "service-inside-sales",
+    "prompt": "Close up of a professional typing on a backlit keyboard in a dark office, with reflection of industrial data on the desk. Dramatic lighting.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-inside-sales.png"
+  },
+  {
+    "id": "service-lead-qualification",
+    "prompt": "Visual representation of data filtering. Complex data streams being organized into precise glowing teal pathways. Dark background.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-lead-qualification.png"
+  },
+  {
+    "id": "service-cold-calling",
+    "prompt": "A sleek, modern desk phone or smartphone on a dark reflective surface next to industrial blueprints. Professional, precise.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-cold-calling.png"
+  },
+  {
+    "id": "service-linkedin",
+    "prompt": "Abstract digital network graph showing professional connections linking together. Deep navy background with bright cyan nodes.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-linkedin.png"
+  },
+  {
+    "id": "service-email-outreach",
+    "prompt": "Abstract visualization of digital messages traveling at high speed through a dark fiber optic network. Precision and speed.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-email-outreach.png"
+  },
+  {
+    "id": "service-digital-visibility",
+    "prompt": "A glowing digital radar or sonar sweeping across a dark grid, highlighting target clusters. Technical and strategic.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "service",
+    "path": "public/images/service-digital-visibility.png"
+  },
+  {
+    "id": "industry-manufacturing",
+    "prompt": "Interior of a modern, clean, highly automated manufacturing plant at night. Dramatic lighting highlighting precision machinery.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-manufacturing.png"
+  },
+  {
+    "id": "industry-machinery",
+    "prompt": "Close-up of heavy industrial machinery components, pristine and metallic, dramatically lit against a dark background.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-machinery.png"
+  },
+  {
+    "id": "industry-engineering",
+    "prompt": "Precision engineering components over glowing digital blueprints. Focus on technical accuracy and high performance.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-engineering.png"
+  },
+  {
+    "id": "industry-automation",
+    "prompt": "A sophisticated robotic arm performing precise tasks in a dark, high-tech facility. Neon and teal lighting.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-automation.png"
+  },
+  {
+    "id": "industry-pumps-valves",
+    "prompt": "High-end industrial valves and piping systems in a commercial facility. Sleek metallic surfaces catching dramatic blue light.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-pumps-valves.png"
+  },
+  {
+    "id": "industry-electrical",
+    "prompt": "Industrial electrical distribution panels with glowing indicators in a dark server room or facility. Power and control.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-electrical.png"
+  },
+  {
+    "id": "industry-precision",
+    "prompt": "Macro photography of a CNC milled precision component, showcasing perfect tolerances. Dramatic rim lighting.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-precision.png"
+  },
+  {
+    "id": "industry-packaging",
+    "prompt": "Automated industrial packaging line in motion. Sleek metal machinery with motion blur, professional industrial environment.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-packaging.png"
+  },
+  {
+    "id": "industry-industrial-services",
+    "prompt": "Engineers in silhouette inspecting a massive industrial installation. Technical expertise, professional service.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-industrial-services.png"
+  },
+  {
+    "id": "industry-energy",
+    "prompt": "Modern energy infrastructure, like a sleek wind turbine or solar array, shot dramatically against a dark twilight sky.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-energy.png"
+  },
+  {
+    "id": "industry-biz-tech",
+    "prompt": "Abstract representation of enterprise software. Glowing data architectures and server racks in a dark data center.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-biz-tech.png"
+  },
+  {
+    "id": "industry-professional-services",
+    "prompt": "A modern, dark-toned corporate boardroom with subtle digital displays. Professional, strategic environment.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-professional-services.png"
+  },
+  {
+    "id": "work-manufacturer-expansion",
+    "prompt": "A glowing map of India with specific industrial clusters illuminated, representing market expansion. High-tech aesthetic.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "work",
+    "path": "public/images/work-manufacturer-expansion.png"
+  },
+  {
+    "id": "work-saas-pipeline",
+    "prompt": "Abstract digital sales funnel converting data particles into solid, structured cubes. Tech business growth concept.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "work",
+    "path": "public/images/work-saas-pipeline.png"
+  },
+  {
+    "id": "work-engineering-referral",
+    "prompt": "Two overlapping networks growing independently, representing proactive sales replacing passive referrals. Dark engineering aesthetic.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "work",
+    "path": "public/images/work-engineering-referral.png"
+  },
+  {
+    "id": "insight-lead-gen-guide",
+    "prompt": "A conceptual compass or navigational tool on top of industrial schematics, glowing in low light. Strategy and guidance.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insight",
+    "path": "public/images/insight-lead-gen-guide.png"
+  },
+  {
+    "id": "insight-abm-industrial",
+    "prompt": "A sniper scope or precise targeting reticle overlaying an abstract industrial landscape. Focus and accuracy.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insight",
+    "path": "public/images/insight-abm-industrial.png"
+  },
+  {
+    "id": "insight-outsourced-sales",
+    "prompt": "Gears of different sizes interlocking perfectly, with one set glowing teal representing an integrated external team.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insight",
+    "path": "public/images/insight-outsourced-sales.png"
+  },
+  {
+    "id": "og-image",
+    "prompt": "A wide, dramatic shot of a high-tech industrial facility with a glowing digital pipeline overlaid. The scene communicates advanced B2B sales and market execution. Dark background, navy and teal accents. No text.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 630,
+    "section": "meta",
+    "path": "public/images/og-image.png"
+  }
+]
