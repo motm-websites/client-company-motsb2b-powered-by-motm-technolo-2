@@ -9,6 +9,16 @@ import { fadeUp, staggerContainer, staggerItem } from "@/lib/animations";
 
 export const posts = [
   {
+    slug: "how-to-evaluate-b2b-vendors",
+    title: "how to evaluate b2b vendors",
+    excerpt: "Learn how to evaluate b2b vendors with a practical checklist covering requirements, total costs, references, risk, and scoring.",
+    date: "2026-12-10",
+    category: "Guide",
+    readTime: "5 min read",
+    icon: Target,
+    image: "insight-lead-gen-guide",
+  },
+  {
     slug: "b2b-lead-generation-india-guide",
     title: "B2B Lead Generation in India: A Practical Guide for Manufacturers and Engineering Companies",
     excerpt: "Most Indian B2B companies treat lead generation as a contact database problem. It is not. This guide explains why qualified market development produces better pipeline outcomes than raw contact lists.",
@@ -37,7 +47,7 @@ export const posts = [
     readTime: "8 min read",
     icon: Users,
     image: "insight-outsourced-sales"
-  }
+  },
 ];
 
 export default function InsightsPage() {

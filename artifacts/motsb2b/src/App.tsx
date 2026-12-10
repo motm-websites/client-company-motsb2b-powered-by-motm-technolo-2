@@ -16,6 +16,7 @@ import ContactPage from "@/pages/ContactPage";
 import InsightsPage from "@/pages/InsightsPage";
 import InsightsPostPage from "@/pages/InsightsPostPage";
 import NotFound from "@/pages/not-found";
+import HowToEvaluateB2bVendorsPage from '@/pages/HowToEvaluateB2bVendorsPage';
 
 const queryClient = new QueryClient();
 
@@ -36,6 +37,7 @@ function Router() {
       <Route path="/work" component={WorkPage} />
       <Route path="/contact" component={ContactPage} />
       <Route path="/insights" component={InsightsPage} />
+      <Route path="/insights/how-to-evaluate-b2b-vendors" component={HowToEvaluateB2bVendorsPage} />
       <Route path="/insights/:slug" component={InsightsPostPage} />
       <Route component={NotFound} />
     </Switch>
