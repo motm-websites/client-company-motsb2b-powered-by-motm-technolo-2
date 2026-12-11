@@ -9,6 +9,16 @@ import { fadeUp, staggerContainer, staggerItem } from "@/lib/animations";
 
 export const posts = [
   {
+    slug: "b2b-marketing-strategy",
+    title: "B2B marketing strategy",
+    excerpt: "Build a B2B marketing strategy with steps for audience research, positioning, channel selection, budgeting, and measurement.",
+    date: "2026-12-11",
+    category: "Guide",
+    readTime: "7 min read",
+    icon: Target,
+    image: "insight-lead-gen-guide",
+  },
+  {
     slug: "how-to-evaluate-b2b-vendors",
     title: "how to evaluate b2b vendors",
     excerpt: "Learn how to evaluate b2b vendors with a practical checklist covering requirements, total costs, references, risk, and scoring.",
