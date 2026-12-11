@@ -11,7 +11,7 @@ export const posts = [
   {
     slug: "b2b-marketing-strategy",
     title: "B2B marketing strategy",
-    excerpt: "Build a B2B marketing strategy with practical guidance on audience, positioning, channel choices, budget, measurement, and a focused first 90 days.",
+    excerpt: "Build a B2B marketing strategy by defining your audience, positioning, channel mix, operating plan, and measurement approach.",
     date: "2026-12-11",
     category: "Guide",
     readTime: "7 min read",
